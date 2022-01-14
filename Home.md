@@ -12,9 +12,16 @@ Rompe el paradigma de 3 capas la cual tiene el inconveniente de tener alto acopl
 ## Modelo Onion (Alta escalabilidad)
 ![Modelo Onion](https://www.codeguru.com/wp-content/uploads/2021/07/Onion1.png)
 
-## Capa de dominio
+## -Capa de dominio
 Es el centro de la arquitectura. Contiene todas las entidades de dominio las cuales no tienen ningun tipo de dependencias. Son planos sin una lógica de código masiva o compleja.
 
-## Servicios de dominio
+## -Servicios de dominio
+Define las interfaces necesarias para permitir almacenar y recuperar objetos
+
+## -Servicios de Aplicación
+Abre la puerta al corazon de la cebolla. Aqui se implementan las interfaces para brindar la funcionalidad al anillo externo (UI, Infraestructura y Test)
+
+## -UI, Infraestructura y Tests
+Es el aro exterior para los componentes que cambian con mayor frecuencia, este anillo tiene una implementación para le principio de inyección de dependencias
 
 
