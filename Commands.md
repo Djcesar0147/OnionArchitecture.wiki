@@ -1,8 +1,7 @@
-Code First
+## Code First
 
-#Crea el primer archivo de migracion
+### #Crea el primer archivo de migracion
 add-migration initialDb-o Migratios
 
-#Aplica los cambios de la migracion en la DB
-UPDATE
+### #Aplica los cambios de la migracion en la DB
 update-database
